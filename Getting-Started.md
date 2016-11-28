@@ -5,7 +5,18 @@
 3. [Setting up the Database](#Setting-up)
 
 # Background<a name="Background"></a>
-Within the WaDE framework, data are not transferred to a central repository, but instead remain within their state’s home IT environment or on a “cloud” application. A listing of the data housed by each state is provided via a “Central Catalog.” Once the desired dataset is identified, the data are retrieved using web services and returned to the user in tables and charts, or the underlying XML can be automatically downloaded or pulled into models and spreadsheets.
+Within the WaDE framework, data are not transferred to a central repository, but instead remain within their state’s home IT environment or on a “cloud” application. 
+
+[[https://github.com/wadewswc/wade-mssql/blob/master/wiki/System%20Architecture.PNG]]
+
+**Figure 1. Generalized System Architecture Diagram for States' In-House WaDE Applications**
+
+[[https://github.com/wadewswc/wade-mssql/blob/master/wiki/System%20Architecture%20Cloud.PNG]]
+
+**Figure 2. Generalized System Architecture Diagram for States' Cloud-based WaDE Applications**
+
+
+A listing of the data housed by each state is provided via a “Central Catalog.” Once the desired dataset is identified, the data are retrieved using web services and returned to the user in tables and charts, or the underlying XML can be automatically downloaded or pulled into models and spreadsheets.
 
 # Database Components<a name="DB-Elements"></a>
 For a full list of data elements and the definitions for the data elements that will be exchanged as part of WaDE v0.2, click [here](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_Data_Dictionary_Printable_2016_Update-1.pdf).
