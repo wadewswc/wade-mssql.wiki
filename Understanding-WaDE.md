@@ -44,9 +44,11 @@ This [document](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaD
 ***
 # Database Schema<a name="DB-schema"></a>
 
-## WaDE Database Entity Relationship Diagram (Summary/Aggregated Data). [This](http://www.westernstateswater.org/wp-content/uploads/2012/10/Summary-Data-ERD-Diagram.pdf) ERD shows the database schema for summarized/aggregated data that can be shared in WaDE. It omits all of the site-specific/detailed data tables, and various look-up tables for reoccurring data.
+## WaDE Database Entity Relationship Diagram (Summary/Aggregated Data). 
+[This](http://www.westernstateswater.org/wp-content/uploads/2012/10/Summary-Data-ERD-Diagram.pdf) ERD shows the database schema for summarized/aggregated data that can be shared in WaDE. It omits all of the site-specific/detailed data tables, and various look-up tables for reoccurring data.
 
-## WaDE Database Entity Relationship Diagram (Detailed/Site-Specific Data). [This](http://www.westernstateswater.org/wp-content/uploads/2012/10/Detailed-Data-ERD-Diagram.pdf) ERD shows the database schema for detailed/site-specific data that can be shared in WaDE. It omits all of the summary data tables, and various look-up tables for reoccurring data.
+## WaDE Database Entity Relationship Diagram (Detailed/Site-Specific Data). 
+[This](http://www.westernstateswater.org/wp-content/uploads/2012/10/Detailed-Data-ERD-Diagram.pdf) ERD shows the database schema for detailed/site-specific data that can be shared in WaDE. It omits all of the summary data tables, and various look-up tables for reoccurring data.
 
 The ERD for both summary and site-specific data can be found [here](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_DB_No_Lookups.pdf). 
 ***
