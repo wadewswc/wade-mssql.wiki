@@ -1,4 +1,4 @@
 * [Home] (https://github.com/wadewswc/wade-mssql/wiki)
 * [Understanding WaDE] (https://github.com/wadewswc/wade-mssql/wiki/Getting-Started-with-WaDE)
 * [Setting Up] (https://github.com/wadewswc/wade-mssql/wiki/Setting-up-WaDE)
-* [Draft Items] (https://github.com/wadewswc/wade-mssql/wiki/Draft-Items)
+* [General Guidelines] (https://github.com/wadewswc/wade-mssql/wiki/Draft-Items)
