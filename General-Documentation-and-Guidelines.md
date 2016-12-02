@@ -1,3 +1,5 @@
+The Water Information and Data Subcommittee created four workgroups to lay the groundwork for the development of the data exchange. These workgroups are 1) State Capabilities Assessment Workgroup, 2) Methods Workgroup, 3) Data Exchange Template (Schema Development) Workgroup, and 4) Data Exchange Methodology Workgroup.
+
 # Data Exchange Issues and Recommendations
 Workgroup 4 has made recommendations for an approach to the data exchange that meets the needs of the states and supports the needs of the WaDE project.
 ***
