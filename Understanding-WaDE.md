@@ -31,7 +31,7 @@ A listing of the data housed by each state is provided via a “Central Catalog.
 For a full list of data elements and the definitions for the data elements that will be exchanged as part of WaDE v0.2, click [here](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_Data_Dictionary_Printable_2016_Update-1.pdf).
 
 ## Data Exchange Template for WaDE Data Schema
-This [document](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_DET_v0.2_Oct2015.xlsx) provides detailed information for each data element, in the order in which the data element falls within the schema, expected formats, and the XML name for each element.
+[This](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_DET_v0.2_Oct2015.xlsx) document provides detailed information for each data element, in the order in which the data element falls within the schema, expected formats, and the XML name for each element.
 
 ### Data Exchange Template for GetCatalog
 [This](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_GetCatalog_DET_v0.2_Oct2015.xlsx) document provides detailed information for each data element in the GetCatalog web service, in the order in which the data element falls within the GetCatalog schema, and the XML name for each element.
