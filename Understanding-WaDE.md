@@ -3,6 +3,7 @@
 1. [Background](#Background)
 2. [Data Elements and XML Schema](#DB-Elements)
 3. [Database Schema](#DB-Schema)
+4. [Web Services](#Web-Services)
 
 # Background<a name="Background"></a>
 Within the WaDE framework, data are not transferred to a central repository, but instead remain within their state’s home IT environment or on a “cloud” application. 
@@ -49,7 +50,7 @@ This [document](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaD
 
 The ERD for both summary and site-specific data can be found [here](http://www.westernstateswater.org/wp-content/uploads/2012/10/WaDE_DB_No_Lookups.pdf). 
 ***
-# Web Services<a name="Web-services"></a>
+# Web Services<a name="Web-Services"></a>
 ##WADE FCD v0.2 Final Draft: 
 [This](http://www.westernstateswater.org/wp-content/uploads/2012/10/WADE-FCD-v0.2-Final-Draft.pdf) document describes in detail and depth the exchange methods and components that a partner would need to implement to maintain compatible services and data as part of the WaDE data exchange, as well as how the users access and consume the data services.
 
