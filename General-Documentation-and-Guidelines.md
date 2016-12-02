@@ -13,7 +13,7 @@ These recommendations are located in the draft items on the WaDE webpage [here](
 The purpose of the document is to identify the process by which the workgroup develops its recommendations for the subcommittee. All issues identified in this document will have one or more proposed solutions. For each of those solutions, the pros and cons will also be identified. Finally, the workgroup will make a recommendation for addressing each issue.
 
 # Western State Water Program Capabilities Assessment Survey Report
-This document was developed by Workgroup 2 and is a compilation of survey results submitted by WSWC member states concerning their water planning and data hosting practices.
+This document was developed by the State Capabilities Assessment Workgroup and is a compilation of survey results submitted by WSWC member states concerning their water planning and data hosting practices.
 ***
 The survey report is available in the draft documents of the WaDE webpage [here](http://www.westernstateswater.org/wp-content/uploads/2014/06/Western-State-Water-Program-Capabilities-Assessment-Survey-Report-FINAL-June2014.pdf).
 
